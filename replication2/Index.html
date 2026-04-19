@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viewmax</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <div class="logo">VIEWMAX</div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#affiliate">Affiliate</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="nav-btn open-login">Login</button>
+        <button class="nav-btn primary open-signup">Sign Up</button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="home" class="page">
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          Create Viral Videos
+          <span>With AI Precision</span>
+        </h1>
+        <p class="hero-text">
+          Luxury tools for creators who want reach, speed and style.
+        </p>
+        <div class="hero-actions">
+          <button class="cta-btn">Start Creating</button>
+          <button class="secondary-btn">View Examples</button>
+        </div>
+      </div>
+    </section>
+
+   <section id="videos" class="video-showcase">
+
+  <div class="video-top">
+    <div class="video-top-left">
+      <h2 class="section-title">Trending Creations</h2>
+      <p class="section-subtext">
+        Hand-picked AI generated content performing globally.
+      </p>
+    </div>
+
+    <div class="video-top-right">
+      <div class="video-large-box">
+        <video src="videos/featured-1.mp4" autoplay muted loop playsinline></video>
+      </div>
+
+      <div class="video-large-box">
+        <video src="videos/featured-2.mp4" autoplay muted loop playsinline></video>
+      </div>
+    </div>
+  </div>
+
+  <div class="video-reel-wrapper">
+    <button class="reel-arrow left-arrow">‹</button>
+
+    <div class="video-reel">
+      <div class="reel-track">
+        <div class="reel-item">
+          <video src="videos/reel-1.mp4" muted loop playsinline></video>
+        </div>
+        <div class="reel-item">
+          <video src="videos/reel-2.mp4" muted loop playsinline></video>
+        </div>
+        <div class="reel-item">
+          <video src="videos/reel-3.mp4" muted loop playsinline></video>
+        </div>
+        <div class="reel-item">
+          <video src="videos/reel-4.mp4" muted loop playsinline></video>
+        </div>
+        <div class="reel-item">
+          <video src="videos/reel-5.mp4" muted loop playsinline></video>
+        </div>
+        <div class="reel-item">
+          <video src="videos/reel-6.mp4" muted loop playsinline></video>
+        </div>
+        <div class="reel-item">
+          <video src="videos/reel-7.mp4" muted loop playsinline></video>
+        </div>
+        <div class="reel-item">
+          <video src="videos/reel-8.mp4" muted loop playsinline></video>
+        </div>
+        <div class="reel-item">
+          <video src="videos/reel-9.mp4" muted loop playsinline></video>
+        </div>
+      </div>
+    </div>
+
+    <button class="reel-arrow right-arrow">›</button>
+  </div>
+
+</section>
+
+
+    <section id="features" class="section features">
+  <h2 class="section-title">Everything You Need to Create Viral Content</h2>
+  <p class="section-subtext">
+    AI-powered tools to generate videos, remove watermarks, create voiceovers, and more.
+  </p>
+
+  <div class="card-grid">
+
+    <div class="feature-card">
+      <h3>Sora AI Video Generator</h3>
+      <p>Generate stunning AI videos without watermarks powered by Sora 2.</p>
+      <button class="nav-btn primary">Try Now →</button>
+    </div>
+
+    <div class="feature-card">
+      <h3>AI Voiceover</h3>
+      <p>Generate natural-sounding voiceovers for your videos using AI.</p>
+      <button class="nav-btn primary">Try Now →</button>
+    </div>
+
+    <div class="feature-card">
+      <h3>AI Scriptwriter</h3>
+      <p>Create engaging scripts for your videos with AI-powered writing.</p>
+      <button class="nav-btn primary">Try Now →</button>
+    </div>
+
+    <div class="feature-card">
+      <h3>Caption Remover</h3>
+      <p>Remove captions from videos with our AI-powered caption remover.</p>
+      <button class="nav-btn primary">Try Now →</button>
+    </div>
+
+    <div class="feature-card">
+      <h3>Watermark Remover</h3>
+      <p>Automatically clean watermarks from videos using our Viewmax AI.</p>
+      <button class="nav-btn primary">Try Now →</button>
+    </div>
+
+    <div class="feature-card">
+      <h3>AI Upscaler <span style="opacity:.6;font-size:12px">(Coming Soon)</span></h3>
+      <p>Upscale and enhance video quality with AI-powered technology.</p>
+      <button class="nav-btn" disabled style="opacity:.5;cursor:not-allowed;">
+        Coming Soon
+      </button>
+    </div>
+
+  </div>
+</section>
+
+
+  <section id="pricing"  class="section pricing">
+
+  <span class="pricing-badge">Powerful Tools, Predictable Prices</span>
+
+  <h2 class="section-title">You Need a Plan to Go Viral</h2>
+  <p class="section-subtext">
+    From your first upload to millions of views, we’ve got you covered.
+    Cancel anytime, no questions asked.
+  </p>
+
+  <div class="pricing-toggle">
+    <button class="toggle-btn active" data-plan="monthly">Monthly</button>
+    <button class="toggle-btn" data-plan="annual">
+      Annual <span>Save 30%</span>
+    </button>
+  </div>
+
+  <div class="pricing-grid">
+
+    <!-- BASIC -->
+    <div class="price-card">
+      <h3>Basic</h3>
+
+      <p class="price" data-monthly="$19" data-annual="$19">
+        $19 <span>/month</span>
+      </p>
+
+      <p class="price-note"
+         data-monthly="For casual creators with low posting frequency."
+         data-annual="For casual creators with low posting frequency.">
+        For casual creators with low posting frequency.
+      </p>
+
+      <ul class="price-features">
+        <li>200 Viewmax Credits/month</li>
+        <li>Sora 2 video generator</li>
+        <li>AI voiceover & script generator</li>
+        <li>Auto captions</li>
+        <li>Up to 100 video exports</li>
+      </ul>
+
+    <button class="secondary-btn pricing-start">Get Started</button>
+
+
+    </div>
+
+    <!-- PRO -->
+    <div class="price-card featured">
+      <span class="popular-tag">Most Popular</span>
+
+      <h3>Professional</h3>
+
+      <p class="price" data-monthly="$29" data-annual="$24">
+        $29 <span>/month</span>
+      </p>
+
+      <p class="price-note"
+         data-monthly="Best for creators serious about growth."
+         data-annual="Best for creators serious about growth.">
+        Best for creators serious about growth.
+      </p>
+
+      <ul class="price-features">
+        <li>350 Viewmax Credits/month</li>
+        <li>Sora 2 video generator</li>
+        <li>AI voiceover & script generator</li>
+        <li>Auto captions</li>
+        <li>Up to 175 video exports</li>
+        <li>YouTube video downloader</li>
+        <li>Exclusive community access</li>
+      </ul>
+
+     <button class="secondary-btn pricing-start">Get Started</button>
+
+
+    </div>
+
+    <!-- CREATOR -->
+    <div class="price-card">
+      <h3>Creator</h3>
+
+      <p class="price" data-monthly="$69" data-annual="$49">
+        $69 <span>/month</span>
+      </p>
+
+      <p class="price-note"
+         data-monthly="For experienced creators who want the best tools."
+         data-annual="For experienced creators who want the best tools.">
+        For experienced creators who want the best tools.
+      </p>
+
+      <ul class="price-features">
+        <li>800 Viewmax Credits/month</li>
+        <li>Access to Sora 2 Pro (1080p)</li>
+        <li>AI voiceover & script generator</li>
+        <li>Auto captions</li>
+        <li>Up to 400 video exports</li>
+        <li>Everything in previous plans</li>
+      </ul>
+<button class="secondary-btn pricing-start">Get Started</button>
+
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+    <section id="affiliate" class="section affiliate">
+  <div class="affiliate-header">
+    <h2 class="section-title">Affiliate Program</h2>
+    <p class="section-subtext">
+      Earn by promoting tools creators already love.
+    </p>
+  </div>
+
+  <div class="affiliate-grid">
+    <div class="affiliate-card">
+      <h3>High Commissions</h3>
+      <p>Earn up to 40% recurring commission on every referral.</p>
+      <span class="affiliate-tag">Top Benefit</span>
+    </div>
+
+    <div class="affiliate-card featured">
+      <h3>Instant Tracking</h3>
+      <p>Real-time dashboard with transparent analytics.</p>
+      <span class="affiliate-tag">Most Popular</span>
+    </div>
+
+    <div class="affiliate-card">
+      <h3>Global Reach</h3>
+      <p>Promote worldwide with zero limitations.</p>
+      <span class="affiliate-tag">Worldwide</span>
+    </div>
+  </div>
+
+  <div class="affiliate-cta">
+    <button class="cta-btn">Join Affiliate Program</button>
+    <button class="secondary-btn">View Dashboard</button>
+  </div>
+</section>
+
+
+  </main>
+
+ <div class="auth-overlay">
+  <div class="auth-panel">
+
+    <div class="auth-header">
+      <h2 class="auth-title" id="authTitle">Welcome Back</h2>
+      <span class="auth-close">✕</span>
+    </div>
+
+    <!-- LOGIN -->
+    <form class="auth-form login-form active">
+      <input type="email" placeholder="Email" required />
+      <input type="password" placeholder="Password" required />
+      <button type="submit" class="auth-btn">Login</button>
+
+      <p class="auth-switch">
+        Don’t have an account?
+        <span class="switch-to-signup">Create Account</span>
+      </p>
+    </form>
+
+    <!-- SIGNUP -->
+    <form class="auth-form signup-form">
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email" required />
+      <input type="password" placeholder="Password" required />
+      <button type="submit" class="auth-btn">Create Account</button>
+
+      <p class="auth-switch">
+        Already have an account?
+        <span class="switch-to-login">Login</span>
+      </p>
+    </form>
+
+  </div>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
